@@ -1,0 +1,4 @@
+fichier,type,sha256,systeme,operateur,date_marquage,format_marquage
+article-saison.txt,texte,189a9ad88d052bddbf5d2c7da9b7829e852320ab476ab4879770faf513bef0c4,Assistant documentaire de la Maison Clairval (démo),Syntropie (démo),2027-01-15,en-tete structure delimite
+notice-oeuvre.txt,texte,841b7df52479c45d7278df6bc6c81af8b06c95c8a40c77fb92d93159945d1a05,Assistant documentaire de la Maison Clairval (démo),Syntropie (démo),2027-01-15,en-tete structure delimite
+visuel-saison.png,image_png,0aa5ac17e156886fb66d571bfd67428a086a85505c17b6fbe7a82accdaaeda09,Assistant documentaire de la Maison Clairval (démo),Syntropie (démo),2027-01-15,segment tEXt PNG
